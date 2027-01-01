@@ -13,6 +13,7 @@ The goal of this repository is to improve problem-solving skills, strengthen DSA
 - ✅ Linked List
 - ✅ Binary Tree
 - ✅ Math
+- ✅ Binary Tree
 ---
 
 ## Upcoming Topics
@@ -40,6 +41,7 @@ DSA-Java/
 ├── Linked_List/
 ├── Binary Tree/
 ├── Math/
+├── BinarySearch/
 └── README.md
 ```
 
